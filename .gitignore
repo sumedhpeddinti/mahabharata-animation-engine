@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+# renders (large MP4/PNG output; rebuild with the render commands in docs)
+template/out/
+# secrets
+.env
+.env.*
+*.env
+# OS / editor
+.DS_Store
+Thumbs.db
